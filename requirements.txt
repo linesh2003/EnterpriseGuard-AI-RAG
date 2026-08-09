@@ -1,0 +1,10 @@
+python-dotenv
+langchain
+langchain-groq
+langchain-community
+langgraph
+faiss-cpu
+rank-bm25
+langchain-cohere
+jina
+streamlit
